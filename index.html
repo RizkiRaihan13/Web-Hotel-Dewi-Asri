@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Dewi Asri - Pengalaman Menginap Nyaman & Elegan</title>
+    <meta name="description"
+        content="Hotel Dewi Asri menawarkan kenyamanan dan kemewahan dengan harga terjangkau di lokasi strategis.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Dewi Asri<span class="dot">.</span></a>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#rooms" class="nav-link">Kamar</a></li>
+                    <li><a href="#facilities" class="nav-link">Fasilitas</a></li>
+                    <li><a href="#gallery" class="nav-link">Galeri</a></li>
+                    <li><a href="#contact" class="nav-link">Kontak</a></li>
+                </ul>
+                <a href="#booking" class="btn-primary nav-btn">Booking Sekarang</a>
+            </nav>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <!-- Image will be set via CSS or img tag -->
+            <img src="assets/images/home.jpg" alt="Hotel Dewi Asri Lobby" class="hero-img">
+            <div class="overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <span class="subtitle" data-aos="fade-up">Selamat Datang di Hotel Dewi Asri</span>
+            <h1 class="title" data-aos="fade-up" data-aos-delay="100" style="color: aliceblue;">Kenyamanan & Kemewahan
+                <br>Yang Tak Terlupakan
+            </h1>
+            <p class="description" data-aos="fade-up" data-aos-delay="200">
+                Nikmati pengalaman menginap terbaik dengan pelayanan ramah, fasilitas lengkap,
+                dan lokasi strategis di jantung kota.
+            </p>
+            <div class="hero-btns" data-aos="fade-up" data-aos-delay="300">
+                <a href="#booking" class="btn-primary">Booking Sekarang</a>
+                <a href="#rooms" class="btn-secondary">Lihat Kamar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Highlight -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fa-solid fa-bed"></i>
+                    <h3>Nyaman & Luas</h3>
+                    <p>Kamar didesain untuk kenyamanan istirahat Anda.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h3>Lokasi Strategis</h3>
+                    <p>Dekat dengan pusat bisnis dan wisata kota.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-tags"></i>
+                    <h3>Harga Terjangkau</h3>
+                    <p>Kemewahan hotel bintang dengan harga bersahabat.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Pilihan Kamar</span>
+                <h2>Kenyamanan Sesuai Kebutuhan Anda</h2>
+                <p>Temukan tipe kamar yang paling pas untuk liburan atau perjalanan bisnis Anda.</p>
+            </div>
+
+            <div class="rooms-grid">
+                <!-- Room Items to be populated here or hardcoded -->
+                <!-- Example Room Card -->
+                <div class="room-card">
+                    <div class="room-slider">
+                        <div class="slider-wrapper">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Executive+1"
+                                alt="Executive Room 1">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Executive+2"
+                                alt="Executive Room 2">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Executive+3"
+                                alt="Executive Room 3">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Executive+4"
+                                alt="Executive Room 4">
+                        </div>
+                        <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+                        <div class="price-tag">Rp 750.000 <small>/ malam</small></div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Executive Room</h3>
+                        <ul class="amenities">
+                            <li><i class="fa-solid fa-user"></i> 2 Tamu</li>
+                            <li><i class="fa-solid fa-wifi"></i> WiFi</li>
+                            <li><i class="fa-solid fa-snowflake"></i> AC</li>
+                            <li><i class="fa-solid fa-bath"></i> Bathtub</li>
+                        </ul>
+                        <a href="#booking" class="btn-outline">Pesan Sekarang</a>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-slider">
+                        <div class="slider-wrapper">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Deluxe+1" alt="Deluxe Room 1">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Deluxe+2" alt="Deluxe Room 2">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Deluxe+3" alt="Deluxe Room 3">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Deluxe+4" alt="Deluxe Room 4">
+                        </div>
+                        <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+                        <div class="price-tag">Rp 550.000 <small>/ malam</small></div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Deluxe Room</h3>
+                        <ul class="amenities">
+                            <li><i class="fa-solid fa-user"></i> 2 Tamu</li>
+                            <li><i class="fa-solid fa-wifi"></i> WiFi</li>
+                            <li><i class="fa-solid fa-snowflake"></i> AC</li>
+                            <li><i class="fa-solid fa-shower"></i> Hot Shower</li>
+                        </ul>
+                        <a href="#booking" class="btn-outline">Pesan Sekarang</a>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-slider">
+                        <div class="slider-wrapper">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Standard+A+1" alt="Standard A 1">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Standard+A+2" alt="Standard A 2">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Standard+A+3" alt="Standard A 3">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Standard+A+4" alt="Standard A 4">
+                        </div>
+                        <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+                        <div class="price-tag">Rp 400.000 <small>/ malam</small></div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Standard A</h3>
+                        <ul class="amenities">
+                            <li><i class="fa-solid fa-user"></i> 2 Tamu</li>
+                            <li><i class="fa-solid fa-wifi"></i> WiFi</li>
+                            <li><i class="fa-solid fa-snowflake"></i> AC</li>
+                            <li><i class="fa-solid fa-tv"></i> TV</li>
+                        </ul>
+                        <a href="#booking" class="btn-outline">Pesan Sekarang</a>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-slider">
+                        <div class="slider-wrapper">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Standard+B+1" alt="Standard B 1">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Standard+B+2" alt="Standard B 2">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Standard+B+3" alt="Standard B 3">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Standard+B+4" alt="Standard B 4">
+                        </div>
+                        <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+                        <div class="price-tag">Rp 350.000 <small>/ malam</small></div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Standard B</h3>
+                        <ul class="amenities">
+                            <li><i class="fa-solid fa-user"></i> 2 Tamu</li>
+                            <li><i class="fa-solid fa-wifi"></i> WiFi</li>
+                            <li><i class="fa-solid fa-fan"></i> Fan</li>
+                            <li><i class="fa-solid fa-tv"></i> TV</li>
+                        </ul>
+                        <a href="#booking" class="btn-outline">Pesan Sekarang</a>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-slider">
+                        <div class="slider-wrapper">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Economic+1" alt="Economic 1">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Economic+2" alt="Economic 2">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Economic+3" alt="Economic 3">
+                            <img src="https://placehold.co/600x400/8E7C5D/FFFFFF?text=Economic+4" alt="Economic 4">
+                        </div>
+                        <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+                        <div class="price-tag">Rp 250.000 <small>/ malam</small></div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Economic Room</h3>
+                        <ul class="amenities">
+                            <li><i class="fa-solid fa-user"></i> 1 Tamu</li>
+                            <li><i class="fa-solid fa-wifi"></i> WiFi</li>
+                            <li><i class="fa-solid fa-fan"></i> Fan</li>
+                        </ul>
+                        <a href="#booking" class="btn-outline">Pesan Sekarang</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="facilities section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Fasilitas Hotel</span>
+                <h2>Layanan & Kenyamanan</h2>
+            </div>
+            <div class="facilities-grid">
+                <div class="facility-item">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+                    <h4>Free High-Speed WiFi</h4>
+                    <p>Akses internet cepat di seluruh area hotel.</p>
+                </div>
+                <div class="facility-item">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-square-parking"></i>
+                    </div>
+                    <h4>Area Parkir Luas</h4>
+                    <p>Parkir aman dan luas untuk kendaraan Anda.</p>
+                </div>
+                <div class="facility-item">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h4>Resepsionis 24 Jam</h4>
+                    <p>Layanan siap membantu kebutuhan Anda kapan saja.</p>
+                </div>
+                <div class="facility-item">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-mug-hot"></i>
+                    </div>
+                    <h4>Coffee Shop</h4>
+                    <p>Nikmati kopi dan camilan di area santai kami.</p>
+                </div>
+                <div class="facility-item">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-broom"></i>
+                    </div>
+                    <h4>Housekeeping Harian</h4>
+                    <p>Kamar selalu bersih dan rapi setiap hari.</p>
+                </div>
+                <div class="facility-item">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h4>Keamanan 24 Jam</h4>
+                    <p>Sistem keamanan dan CCTV untuk kenyamanan Anda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Galeri Foto</span>
+                <h2>Sudut Keindahan Hotel</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://placehold.co/800x600/CCCCCC/666666?text=Gallery+1" alt="Hotel Interior">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.co/400x300/CCCCCC/666666?text=Gallery+2" alt="Hotel Room">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.co/400x300/CCCCCC/666666?text=Gallery+3" alt="Hotel Detail">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.co/400x300/CCCCCC/666666?text=Gallery+4" alt="Hotel Amenity">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://placehold.co/400x300/CCCCCC/666666?text=Gallery+5" alt="Hotel Exterior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking section-padding bg-dark">
+        <div class="container">
+            <div class="booking-wrap">
+                <div class="booking-text">
+                    <span class="subtitle light">Reservasi Online</span>
+                    <h2 class="light-text">Rencanakan Menginap Anda Sekarang</h2>
+                    <p class="light-text">Isi formulir di samping untuk melakukan pemesanan kamar. Tim kami akan segera
+                        menghubungi Anda untuk konfirmasi ketersediaan.</p>
+                    <div class="contact-info-booking">
+                        <div class="ci-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+62 812 3456 7890</span>
+                        </div>
+                        <div class="ci-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>reservasi@hoteldewiasri.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="booking-form-box">
+                    <form action="#" class="booking-form">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" placeholder="Nama Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="email@contoh.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="whatsapp">Nomor WhatsApp</label>
+                            <input type="tel" id="whatsapp" placeholder="0812..." required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkin">Check-In</label>
+                                <input type="date" id="checkin" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkout">Check-Out</label>
+                                <input type="date" id="checkout" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guests">Tamu</label>
+                                <select id="guests">
+                                    <option value="1">1 Orang</option>
+                                    <option value="2">2 Orang</option>
+                                    <option value="3">3 Orang</option>
+                                    <option value="4+">4+ Orang</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="room-type">Tipe Kamar</label>
+                                <select id="room-type">
+                                    <option value="Executive">Executive</option>
+                                    <option value="Deluxe">Deluxe</option>
+                                    <option value="Standard A">Standard A</option>
+                                    <option value="Standard B">Standard B</option>
+                                    <option value="Economic">Economic</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="notes">Catatan Tambahan</label>
+                            <textarea id="notes" rows="3" placeholder="Permintaan khusus..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Pesan Sekarang</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <h3>Dewi Asri<span class="dot">.</span></h3>
+                    <p>Hotel nyaman dengan pelayanan terbaik di kelasnya. Pilihan tepat untuk istirahat Anda.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#rooms">Kamar</a></li>
+                        <li><a href="#facilities">Fasilitas</a></li>
+                        <li><a href="#booking">Booking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontak Kami</h4>
+                    <p><i class="fa-solid fa-location-dot"></i> Jl. Raya Tasikmalaya No. 123, Jawa Barat</p>
+                    <p><i class="fa-solid fa-phone"></i> (0265) 123456</p>
+                    <p><i class="fa-solid fa-envelope"></i> info@hoteldewiasri.com</p>
+                </div>
+                <div class="footer-col map-col">
+                    <!-- Google Maps Embed Placehoder -->
+                    <div class="map-placeholder">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126646.2096739772!2d108.1593740871328!3d-7.32717618063773!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f56e6z1z1z1z1%3A0x1z1z1z1z1z1z1z1!2sTasikmalaya%2C%20West%20Java!5e0!3m2!1sen!2sid!4v1680000000000!5m2!1sen!2sid"
+                            width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hotel Dewi Asri. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
